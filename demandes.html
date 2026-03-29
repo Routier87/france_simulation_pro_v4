@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demandes d'aide - France Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><h1>France Simulation</h1><p>Demandes modifiables et supprimables</p></div>
+    <div><a class="action-link" href="index.html">Accueil</a><a class="action-link" href="demandes.html">Demandes d'aide</a></div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Navigation</h2>
+    <div class="nav-title">Menu</div>
+    <a class="nav-link" href="index.html">Accueil</a>
+<a class="nav-link active" href="demandes.html">Demandes d'aide</a>
+<a class="nav-link" href="ferme1.html">Ferme 1 - La centrale agricole</a>
+<a class="nav-link" href="ferme2.html">Ferme 2 - Thomas et Arthur</a>
+<a class="nav-link" href="ferme3.html">Ferme 3 - Rollplay</a>
+<a class="nav-link" href="ferme4.html">Ferme 4 - Routier</a>
+<a class="nav-link" href="ferme5.html">Ferme 5 - Julien</a>
+<a class="nav-link" href="ferme6.html">Ferme 6 - Oxi</a>
+<a class="nav-link" href="ferme7.html">Ferme 7 - Champion</a>
+<a class="nav-link" href="ferme8.html">Ferme 8 - Événement</a>
+<a class="nav-link" href="ferme9.html">Ferme 9 - Vignoble d'hyrion</a>
+<a class="nav-link" href="ferme10.html">Ferme 10 - La Mumu</a>
+<a class="nav-link" href="ferme11.html">Ferme 11 - Supercat</a>
+    <div class="nav-title">Données</div>
+    <button class="btn danger" style="width:100%" onclick="clearAllData()">Réinitialiser les données</button>
+  </aside>
+  <main>
+<section class="hero">
+  <h2>Demandes d'aide</h2>
+  <p>Toutes les demandes du site sont centralisées ici. Tu peux aussi les modifier et les supprimer.</p>
+  <div id="headerStats" class="stats"></div>
+</section>
+<section class="grid">
+  <div class="card">
+    <h3>Toutes les demandes</h3>
+    <p class="lead">Unités disponibles : botte, litres, m³, tonnes.</p>
+    <div id="requestsList" class="list"></div>
+  </div>
+</section>
+</main>
+</div>
+<div class="footer">France Simulation • version HTML multi-pages • sauvegarde locale</div>
+<script src="app.js"></script>
+</body></html>

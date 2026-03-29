@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Accueil - France Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><h1>France Simulation</h1><p>Gestion complète des fermes</p></div>
+    <div><a class="action-link" href="index.html">Accueil</a><a class="action-link" href="demandes.html">Demandes d'aide</a></div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Navigation</h2>
+    <div class="nav-title">Menu</div>
+    <a class="nav-link active" href="index.html">Accueil</a>
+<a class="nav-link" href="demandes.html">Demandes d'aide</a>
+<a class="nav-link" href="ferme1.html">Ferme 1 - La centrale agricole</a>
+<a class="nav-link" href="ferme2.html">Ferme 2 - Thomas et Arthur</a>
+<a class="nav-link" href="ferme3.html">Ferme 3 - Rollplay</a>
+<a class="nav-link" href="ferme4.html">Ferme 4 - Routier</a>
+<a class="nav-link" href="ferme5.html">Ferme 5 - Julien</a>
+<a class="nav-link" href="ferme6.html">Ferme 6 - Oxi</a>
+<a class="nav-link" href="ferme7.html">Ferme 7 - Champion</a>
+<a class="nav-link" href="ferme8.html">Ferme 8 - Événement</a>
+<a class="nav-link" href="ferme9.html">Ferme 9 - Vignoble d'hyrion</a>
+<a class="nav-link" href="ferme10.html">Ferme 10 - La Mumu</a>
+<a class="nav-link" href="ferme11.html">Ferme 11 - Supercat</a>
+    <div class="nav-title">Données</div>
+    <button class="btn danger" style="width:100%" onclick="clearAllData()">Réinitialiser les données</button>
+  </aside>
+  <main>
+<section class="hero">
+  <h2>Accueil</h2>
+  <p>Version améliorée avec demandes modifiables/supprimables sur toutes les fermes, et ajout de l'unité botte.</p>
+  <div id="headerStats" class="stats"></div>
+</section>
+<section class="grid">
+  <div class="card">
+    <h3>Liste des fermes</h3>
+    <p class="lead">Toutes les fermes avec leurs vrais noms.</p>
+    <div id="farmLinks" class="farm-links"></div>
+  </div>
+  <div class="card half">
+    <h3>Nouveautés ajoutées</h3>
+    <div class="list">
+      <div class="item"><strong>Demandes modifiables</strong><div class="muted">Tu peux modifier une demande depuis la page demandes et depuis chaque ferme.</div></div>
+      <div class="item"><strong>Demandes supprimables</strong><div class="muted">Tu peux supprimer une demande partout dans le site.</div></div>
+      <div class="item"><strong>Nouvelle unité botte</strong><div class="muted">Botte ajoutée dans les demandes, calculs et conversions avec litres, m³ et tonnes.</div></div>
+    </div>
+  </div>
+  <div class="card half">
+    <h3>Sauvegarde</h3>
+    <div class="notice">Les demandes, devis et factures restent enregistrés sur le navigateur avec localStorage.</div>
+  </div>
+</section>
+</main>
+</div>
+<div class="footer">France Simulation • version HTML multi-pages • sauvegarde locale</div>
+<script src="app.js"></script>
+</body></html>

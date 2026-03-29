@@ -1,0 +1,4 @@
+Ouvre index.html.
+V4 : les demandes d'aide peuvent maintenant être acceptées par une autre ferme.
+Quand une ferme accepte une demande, le nom de la ferme qui a accepté est enregistré sur la demande.
+La ferme qui a créé la demande reçoit aussi une notification sur sa propre page.

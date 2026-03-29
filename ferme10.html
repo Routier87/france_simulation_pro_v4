@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ferme 10 - La Mumu - France Simulation</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand"><h1>France Simulation</h1><p>Page de la ferme La Mumu</p></div>
+    <div><a class="action-link" href="index.html">Accueil</a><a class="action-link" href="demandes.html">Demandes d'aide</a></div>
+  </div>
+</header>
+<div class="layout">
+  <aside class="sidebar">
+    <h2>Navigation</h2>
+    <div class="nav-title">Menu</div>
+    <a class="nav-link" href="index.html">Accueil</a>
+<a class="nav-link" href="demandes.html">Demandes d'aide</a>
+<a class="nav-link" href="ferme1.html">Ferme 1 - La centrale agricole</a>
+<a class="nav-link" href="ferme2.html">Ferme 2 - Thomas et Arthur</a>
+<a class="nav-link" href="ferme3.html">Ferme 3 - Rollplay</a>
+<a class="nav-link" href="ferme4.html">Ferme 4 - Routier</a>
+<a class="nav-link" href="ferme5.html">Ferme 5 - Julien</a>
+<a class="nav-link" href="ferme6.html">Ferme 6 - Oxi</a>
+<a class="nav-link" href="ferme7.html">Ferme 7 - Champion</a>
+<a class="nav-link" href="ferme8.html">Ferme 8 - Événement</a>
+<a class="nav-link" href="ferme9.html">Ferme 9 - Vignoble d'hyrion</a>
+<a class="nav-link active" href="ferme10.html">Ferme 10 - La Mumu</a>
+<a class="nav-link" href="ferme11.html">Ferme 11 - Supercat</a>
+    <div class="nav-title">Données</div>
+    <button class="btn danger" style="width:100%" onclick="clearAllData()">Réinitialiser les données</button>
+  </aside>
+  <main>
+<section class="hero">
+  <h2 id="farmName" data-farm="La Mumu">Ferme 10 - La Mumu</h2>
+  <p>Gestion complète de la ferme avec calculs, devis, factures et demandes d'aide.</p>
+  <div id="headerStats" class="stats"></div>
+</section>
+<section class="grid">
+  <div class="card half">
+    <h3>Calcul du prix</h3>
+    <p class="lead">Calcule un total avec litres, m³, tonnes ou botte.</p>
+    <div class="form-grid">
+      <div class="col-12"><label>Produit</label><input id="calcProduct" type="text" value="Bois"></div>
+      <div class="col-4"><label>Quantité</label><input id="calcQuantity" type="number" value="1000"></div>
+      <div class="col-4"><label>Unité</label><select id="calcUnit" data-units data-selected="L"></select></div>
+      <div class="col-4"><label>Prix unitaire (€)</label><input id="calcPrice" type="number" value="1"></div>
+      <div class="col-12"><button id="calcBtn" class="btn">Calculer le prix</button></div>
+    </div>
+    <div id="calcResult" class="value-box">Le résultat du calcul s'affichera ici.</div>
+  </div>
+
+  <div class="card half">
+    <h3>Convertisseur</h3>
+    <p class="lead">Convertis entre botte, litres, m³ et tonnes.</p>
+    <div class="form-grid">
+      <div class="col-4"><label>Quantité</label><input id="convertQuantity" type="number" value="1000"></div>
+      <div class="col-4"><label>Depuis</label><select id="convertFrom" data-units data-selected="L"></select></div>
+      <div class="col-4"><label>Vers</label><select id="convertTo" data-units data-selected="M3"></select></div>
+      <div class="col-12"><button id="convertBtn" class="btn secondary">Convertir</button></div>
+    </div>
+    <div id="convertResult" class="value-box">Le résultat de la conversion s'affichera ici.</div>
+  </div>
+
+  <div class="card half">
+    <h3>Créer un devis</h3>
+    <p class="lead">La ferme choisie recevra le devis sur sa page.</p>
+    <div class="form-grid">
+      <div class="col-12"><label>Ferme destinataire</label><select id="quoteDestination"></select></div>
+      <div class="col-6"><label>Produit</label><input id="quoteProduct" type="text" value="Bois"></div>
+      <div class="col-3"><label>Quantité</label><input id="quoteQuantity" type="number" value="1000"></div>
+      <div class="col-3"><label>Unité</label><select id="quoteUnit" data-units data-selected="L"></select></div>
+      <div class="col-6"><label>Prix unitaire (€)</label><input id="quotePrice" type="number" value="1"></div>
+      <div class="col-12"><label>Notes</label><textarea id="quoteNotes"></textarea></div>
+      <div class="col-12"><button id="quoteBtn" class="btn">Créer le devis</button></div>
+    </div>
+  </div>
+
+  <div class="card half">
+    <h3>Créer une facture</h3>
+    <p class="lead">La ferme choisie recevra la facture sur sa page.</p>
+    <div class="form-grid">
+      <div class="col-12"><label>Ferme destinataire</label><select id="invoiceDestination"></select></div>
+      <div class="col-6"><label>Produit</label><input id="invoiceProduct" type="text" value="Bois"></div>
+      <div class="col-3"><label>Quantité</label><input id="invoiceQuantity" type="number" value="1000"></div>
+      <div class="col-3"><label>Unité</label><select id="invoiceUnit" data-units data-selected="L"></select></div>
+      <div class="col-6"><label>Prix unitaire (€)</label><input id="invoicePrice" type="number" value="1"></div>
+      <div class="col-12"><label>Notes</label><textarea id="invoiceNotes"></textarea></div>
+      <div class="col-12"><button id="invoiceBtn" class="btn">Créer la facture</button></div>
+    </div>
+  </div>
+
+  <div class="card half">
+    <h3>Créer une demande d'aide</h3>
+    <p class="lead">La demande sera ajoutée à la page Demandes d'aide et visible sur toutes les fermes.</p>
+    <div class="form-grid">
+      <div class="col-6"><label>Titre</label><input id="requestTitle" type="text" value="Nouvelle demande"></div>
+      <div class="col-6"><label>Produit</label><input id="requestProduct" type="text" value="Bois"></div>
+      <div class="col-6"><label>Quantité</label><input id="requestQuantity" type="number" value="1000"></div>
+      <div class="col-6"><label>Unité</label><select id="requestUnit" data-units data-selected="BOTTE"></select></div>
+      <div class="col-12"><label>Détails</label><textarea id="requestDetails" placeholder="Exemple : besoin urgent de bois"></textarea></div>
+      <div class="col-12"><button id="requestBtn" class="btn">Publier la demande</button></div>
+    </div>
+  </div>
+
+  <div class="card half">
+    <h3>Liste des demandes d'aide</h3>
+    <p class="lead">Sur chaque ferme, tu peux voir, modifier et supprimer les demandes.</p>
+    <div id="farmRequestsList" class="list"></div>
+  </div>
+
+  
+  <div class="card half">
+    <h3>Notifications de la ferme</h3>
+    <p class="lead">Quand une autre ferme accepte une de vos demandes, le message arrive ici automatiquement.</p>
+    <div id="notificationsList" class="list"></div>
+  </div>
+
+<div class="card half">
+    <h3>Devis liés à cette ferme</h3>
+    <div id="quotesList" class="list"></div>
+  </div>
+
+  <div class="card half">
+    <h3>Factures liées à cette ferme</h3>
+    <div id="invoicesList" class="list"></div>
+  </div>
+</section>
+</main>
+</div>
+<div class="footer">France Simulation • version HTML multi-pages • sauvegarde locale</div>
+<script src="app.js"></script>
+</body></html>
